@@ -16,6 +16,6 @@
     "f1": 0.8432,
     "roc_auc": 0.9575
   },
-  "trained_at_utc": "2026-11-29 10:03",
-  "mlflow_run_id": "17b43796f707418f93fa72950ce4d62b"
+  "trained_at_utc": "2026-11-29 10:15",
+  "mlflow_run_id": "fced8f79f19c422fa596a8fd894b99ca"
 }
